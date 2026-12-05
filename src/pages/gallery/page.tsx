@@ -21,7 +21,6 @@ export default function GalleryPage() {
       <section className="px-4 py-16 md:py-20">
         <div className="max-w-7xl mx-auto">
           <SiteGallery
-            note="These pictures are illustrations until the Centre's own photos are added."
             theme={{ layout: 'strip', ink: '#081C15', muted: '#2D6A4F', accent: '#1B4332', accentInk: '#ffffff', tabBg: '#d8f3dc', radius: '0.5rem', headingClass: 'font-display' }}
           />
         </div>
